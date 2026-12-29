@@ -10,19 +10,19 @@
 
 ### 系统登录
 
-![系统登录](docs/1.png)
+![系统登录](docs/login.png)
 
 ### 评价指标与选项
 
-![评价指标与选项](docs/2.png)
+![评价指标与选项](docs/evaluation.png)
 
 ### 评价记录查询
 
-![评价记录查询](docs/3.png)
+![评价记录查询](docs/records.png)
 
 ### 后台列表
 
-![后台列表](docs/4.png)
+![后台列表](docs/management.png)
 
 ## 初始化数据库
 
